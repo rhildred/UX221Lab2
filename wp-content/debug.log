@@ -1,0 +1,1130 @@
+[16-Jan-2026 17:04:57 UTC] PHP Warning:  Undefined array key "host" in /workspaces/UX221Lab2/.wordpress/wp-includes/pluggable.php on line 1721
+[16-Jan-2026 17:15:39 UTC] Cron reschedule event error for hook: action_scheduler_run_queue, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"every_minute","args":["WP Cron"],"interval":60}
+[16-Jan-2026 17:15:54 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE TABLE wp_shortpixel_folders (
+          id mediumint(9) NOT NULL AUTO_INCREMENT,
+          path varchar(512),
+          name varchar(150),
+          path_md5 char(32),
+          file_count int,
+          status SMALLINT NOT NULL DEFAULT 0,
+          parent SMALLINT DEFAULT 0,
+          ts_checked timestamp,
+          ts_updated timestamp,
+          ts_created timestamp,
+          PRIMARY KEY id (id)
+        ) DEFAULT CHARACTER SET utf8mb4</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Cannot combine AUTOINCREMENT and multiple primary keys in SQLite.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/upgrade.php(3324): WP_SQLite_DB->query('CREATE TABLE wp...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(168): dbDelta(Array)
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(34): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Helper\InstallHelper::activatePlugin(false)
+#5 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#7 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/plugin.php(703): do_action('activate_shortp...', false)
+#8 /workspaces/UX221Lab2/.wordpress/wp-admin/plugins.php(60): activate_plugin('shortpixel-imag...', 'http://localhos...', false)
+#9 {main}</pre>
+ for query CREATE TABLE wp_shortpixel_folders (
+          id mediumint(9) NOT NULL AUTO_INCREMENT,
+          path varchar(512),
+          name varchar(150),
+          path_md5 char(32),
+          file_count int,
+          status SMALLINT NOT NULL DEFAULT 0,
+          parent SMALLINT DEFAULT 0,
+          ts_checked timestamp,
+          ts_updated timestamp,
+          ts_created timestamp,
+          PRIMARY KEY id (id)
+        ) DEFAULT CHARACTER SET utf8mb4 made by activate_plugin, do_action('activate_shortpixel-image-optimiser/wp-shortpixel.php'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Helper\InstallHelper::activatePlugin, ShortPixel\Helper\InstallHelper::checkTables, dbDelta, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:54 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE TABLE wp_shortpixel_meta (
+          id mediumint(10) NOT NULL AUTO_INCREMENT,
+          folder_id mediumint(9) NOT NULL,
+          ext_meta_id int(10),
+          path varchar(512),
+          name varchar(150),
+          path_md5 char(32),
+          compressed_size int(10) NOT NULL DEFAULT 0,
+          compression_type tinyint,
+          keep_exif tinyint DEFAULT 0,
+          cmyk2rgb tinyint DEFAULT 0,
+          resize tinyint,
+          resize_width smallint,
+          resize_height smallint,
+          backup tinyint DEFAULT 0,
+          status SMALLINT NOT NULL DEFAULT 0,
+          retries tinyint NOT NULL DEFAULT 0,
+          message varchar(255),
+          ts_added timestamp,
+          ts_optimized timestamp,
+					extra_info LONGTEXT,
+          PRIMARY KEY sp_id (id)
+        ) DEFAULT CHARACTER SET utf8mb4</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Cannot combine AUTOINCREMENT and multiple primary keys in SQLite.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/upgrade.php(3324): WP_SQLite_DB->query('CREATE TABLE wp...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(169): dbDelta(Array)
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(34): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Helper\InstallHelper::activatePlugin(false)
+#5 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#7 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/plugin.php(703): do_action('activate_shortp...', false)
+#8 /workspaces/UX221Lab2/.wordpress/wp-admin/plugins.php(60): activate_plugin('shortpixel-imag...', 'http://localhos...', false)
+#9 {main}</pre>
+ for query CREATE TABLE wp_shortpixel_meta (
+          id mediumint(10) NOT NULL AUTO_INCREMENT,
+          folder_id mediumint(9) NOT NULL,
+          ext_meta_id int(10),
+          path varchar(512),
+          name varchar(150),
+          path_md5 char(32),
+          compressed_size int(10) NOT NULL DEFAULT 0,
+          compression_type tinyint,
+          keep_exif tinyint DEFAULT 0,
+          cmyk2rgb tinyint DEFAULT 0,
+          resize tinyint,
+          resize_width smallint,
+          resize_height smallint,
+          backup tinyint DEFAULT 0,
+          status SMALLINT NOT NULL DEFAULT 0,
+          retries tinyint NOT NULL DEFAULT 0,
+          message varchar(255),
+          ts_added timestamp,
+          ts_optimized timestamp,
+					extra_info LONGTEXT,
+          PRIMARY KEY sp_id (id)
+        ) DEFAULT CHARACTER SET utf8mb4 made by activate_plugin, do_action('activate_shortpixel-image-optimiser/wp-shortpixel.php'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Helper\InstallHelper::activatePlugin, ShortPixel\Helper\InstallHelper::checkTables, dbDelta, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:54 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE TABLE wp_shortpixel_postmeta (
+			 id bigint unsigned NOT NULL AUTO_INCREMENT,
+			 attach_id bigint unsigned NOT NULL,
+			 parent bigint unsigned NOT NULL,
+			 image_type tinyint default 0,
+			 size varchar(200),
+			 status tinyint default 0,
+			 compression_type tinyint,
+			 compressed_size  int,
+			 original_size int,
+			 tsAdded timestamp,
+			 tsOptimized  timestamp,
+			 extra_info LONGTEXT,
+			 PRIMARY KEY id (id)
+		 ) DEFAULT CHARACTER SET utf8mb4</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Cannot combine AUTOINCREMENT and multiple primary keys in SQLite.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/upgrade.php(3324): WP_SQLite_DB->query('CREATE TABLE wp...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(170): dbDelta(Array)
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(34): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Helper\InstallHelper::activatePlugin(false)
+#5 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#7 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/plugin.php(703): do_action('activate_shortp...', false)
+#8 /workspaces/UX221Lab2/.wordpress/wp-admin/plugins.php(60): activate_plugin('shortpixel-imag...', 'http://localhos...', false)
+#9 {main}</pre>
+ for query CREATE TABLE wp_shortpixel_postmeta (
+			 id bigint unsigned NOT NULL AUTO_INCREMENT,
+			 attach_id bigint unsigned NOT NULL,
+			 parent bigint unsigned NOT NULL,
+			 image_type tinyint default 0,
+			 size varchar(200),
+			 status tinyint default 0,
+			 compression_type tinyint,
+			 compressed_size  int,
+			 original_size int,
+			 tsAdded timestamp,
+			 tsOptimized  timestamp,
+			 extra_info LONGTEXT,
+			 PRIMARY KEY id (id)
+		 ) DEFAULT CHARACTER SET utf8mb4 made by activate_plugin, do_action('activate_shortpixel-image-optimiser/wp-shortpixel.php'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Helper\InstallHelper::activatePlugin, ShortPixel\Helper\InstallHelper::checkTables, dbDelta, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:54 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE TABLE wp_shortpixel_aipostmeta (
+				id bigint unsigned not null AUTO_INCREMENT, 
+				post_type tinyint default 1,
+				attach_id bigint unsigned NOT NULL,  
+				original_data text, 
+				generated_data text, 
+				old_filename varchar(300), 
+				new_filename varchar(300),
+				status int, 
+				tsUpdated timestamp, 
+				PRIMARY KEY id (id)
+		) DEFAULT CHARACTER SET utf8mb4</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Cannot combine AUTOINCREMENT and multiple primary keys in SQLite.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/upgrade.php(3324): WP_SQLite_DB->query('CREATE TABLE wp...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(171): dbDelta(Array)
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(34): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Helper\InstallHelper::activatePlugin(false)
+#5 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#7 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/plugin.php(703): do_action('activate_shortp...', false)
+#8 /workspaces/UX221Lab2/.wordpress/wp-admin/plugins.php(60): activate_plugin('shortpixel-imag...', 'http://localhos...', false)
+#9 {main}</pre>
+ for query CREATE TABLE wp_shortpixel_aipostmeta (
+				id bigint unsigned not null AUTO_INCREMENT, 
+				post_type tinyint default 1,
+				attach_id bigint unsigned NOT NULL,  
+				original_data text, 
+				generated_data text, 
+				old_filename varchar(300), 
+				new_filename varchar(300),
+				status int, 
+				tsUpdated timestamp, 
+				PRIMARY KEY id (id)
+		) DEFAULT CHARACTER SET utf8mb4 made by activate_plugin, do_action('activate_shortpixel-image-optimiser/wp-shortpixel.php'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Helper\InstallHelper::activatePlugin, ShortPixel\Helper\InstallHelper::checkTables, dbDelta, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:54 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX path ON wp_shortpixel_meta ( path)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX pa...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(34): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Helper\InstallHelper::activatePlugin(false)
+#5 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#7 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/plugin.php(703): do_action('activate_shortp...', false)
+#8 /workspaces/UX221Lab2/.wordpress/wp-admin/plugins.php(60): activate_plugin('shortpixel-imag...', 'http://localhos...', false)
+#9 {main}</pre>
+ for query CREATE INDEX path ON wp_shortpixel_meta ( path) made by activate_plugin, do_action('activate_shortpixel-image-optimiser/wp-shortpixel.php'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Helper\InstallHelper::activatePlugin, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:54 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX path ON wp_shortpixel_folders ( path)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX pa...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(34): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Helper\InstallHelper::activatePlugin(false)
+#5 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#7 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/plugin.php(703): do_action('activate_shortp...', false)
+#8 /workspaces/UX221Lab2/.wordpress/wp-admin/plugins.php(60): activate_plugin('shortpixel-imag...', 'http://localhos...', false)
+#9 {main}</pre>
+ for query CREATE INDEX path ON wp_shortpixel_folders ( path) made by activate_plugin, do_action('activate_shortpixel-image-optimiser/wp-shortpixel.php'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Helper\InstallHelper::activatePlugin, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:54 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX attach_id ON wp_shortpixel_postmeta ( attach_id)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX at...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(34): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Helper\InstallHelper::activatePlugin(false)
+#5 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#7 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/plugin.php(703): do_action('activate_shortp...', false)
+#8 /workspaces/UX221Lab2/.wordpress/wp-admin/plugins.php(60): activate_plugin('shortpixel-imag...', 'http://localhos...', false)
+#9 {main}</pre>
+ for query CREATE INDEX attach_id ON wp_shortpixel_postmeta ( attach_id) made by activate_plugin, do_action('activate_shortpixel-image-optimiser/wp-shortpixel.php'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Helper\InstallHelper::activatePlugin, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:54 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX parent ON wp_shortpixel_postmeta ( parent)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX pa...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(34): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Helper\InstallHelper::activatePlugin(false)
+#5 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#7 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/plugin.php(703): do_action('activate_shortp...', false)
+#8 /workspaces/UX221Lab2/.wordpress/wp-admin/plugins.php(60): activate_plugin('shortpixel-imag...', 'http://localhos...', false)
+#9 {main}</pre>
+ for query CREATE INDEX parent ON wp_shortpixel_postmeta ( parent) made by activate_plugin, do_action('activate_shortpixel-image-optimiser/wp-shortpixel.php'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Helper\InstallHelper::activatePlugin, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:54 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX size ON wp_shortpixel_postmeta ( size)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX si...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(34): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Helper\InstallHelper::activatePlugin(false)
+#5 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#7 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/plugin.php(703): do_action('activate_shortp...', false)
+#8 /workspaces/UX221Lab2/.wordpress/wp-admin/plugins.php(60): activate_plugin('shortpixel-imag...', 'http://localhos...', false)
+#9 {main}</pre>
+ for query CREATE INDEX size ON wp_shortpixel_postmeta ( size) made by activate_plugin, do_action('activate_shortpixel-image-optimiser/wp-shortpixel.php'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Helper\InstallHelper::activatePlugin, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:54 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX status ON wp_shortpixel_postmeta ( status)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX st...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(34): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Helper\InstallHelper::activatePlugin(false)
+#5 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#7 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/plugin.php(703): do_action('activate_shortp...', false)
+#8 /workspaces/UX221Lab2/.wordpress/wp-admin/plugins.php(60): activate_plugin('shortpixel-imag...', 'http://localhos...', false)
+#9 {main}</pre>
+ for query CREATE INDEX status ON wp_shortpixel_postmeta ( status) made by activate_plugin, do_action('activate_shortpixel-image-optimiser/wp-shortpixel.php'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Helper\InstallHelper::activatePlugin, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:54 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX compression_type ON wp_shortpixel_postmeta ( compression_type)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX co...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(34): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Helper\InstallHelper::activatePlugin(false)
+#5 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#7 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/plugin.php(703): do_action('activate_shortp...', false)
+#8 /workspaces/UX221Lab2/.wordpress/wp-admin/plugins.php(60): activate_plugin('shortpixel-imag...', 'http://localhos...', false)
+#9 {main}</pre>
+ for query CREATE INDEX compression_type ON wp_shortpixel_postmeta ( compression_type) made by activate_plugin, do_action('activate_shortpixel-image-optimiser/wp-shortpixel.php'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Helper\InstallHelper::activatePlugin, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>SELECT count(id) FROM wp_shortpixel_postmeta WHERE tsOptimized >= '2025-09-16 17:15:56' and tsOptimized <= '2025-10-16 17:15:56'</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: SELECT count(id) FROM wp_shortpixel_postmeta WHERE tsOptimized &gt;= :param0  and tsOptimized &lt;= :param1  | parameters: 2025-09-16 17:15:56, 2025-10-16 17:15:56</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: SQLSTATE[HY000]: General error: 1 no such table: wp_shortpixel_postmeta.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wpdb.php(3041): WP_SQLite_DB->query('SELECT count(id...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(429): wpdb->get_var('SELECT count(id...')
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(208): ShortPixel\Model\StatsModel->countMonthlyOptimized(4)
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(188): ShortPixel\Model\StatsModel->fetchStatData()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/StatsController.php(53): ShortPixel\Model\StatsModel->grab(4)
+#6 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(68): ShortPixel\Controller\StatsController->find('period', 'months', 4)
+#7 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(83): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage(Object(stdClass))
+#8 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(37): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded(Object(stdClass))
+#9 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNoticeModel.php(54): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger()
+#10 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(18): ShortPixel\Model\AdminNoticeModel->load()
+#11 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(228): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load()
+#12 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(200): ShortPixel\Controller\AdminNoticesController->loadNotices()
+#13 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Controller\AdminNoticesController->check_admin_notices('')
+#14 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(false, Array)
+#15 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#16 /workspaces/UX221Lab2/.wordpress/wp-admin/admin-header.php(313): do_action('admin_notices')
+#17 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(244): require_once('/workspaces/UX2...')
+#18 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#19 {main}</pre>
+ for query SELECT count(id) FROM wp_shortpixel_postmeta WHERE tsOptimized >= '2025-09-16 17:15:56' and tsOptimized <= '2025-10-16 17:15:56' made by require_once('wp-admin/admin.php'), require_once('wp-admin/admin-header.php'), do_action('admin_notices'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Controller\AdminNoticesController->check_admin_notices, ShortPixel\Controller\AdminNoticesController->loadNotices, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load, ShortPixel\Model\AdminNoticeModel->load, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage, ShortPixel\Controller\StatsController->find, ShortPixel\Model\StatsModel->grab, ShortPixel\Model\StatsModel->fetchStatData, ShortPixel\Model\StatsModel->countMonthlyOptimized, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>SELECT count(id) FROM wp_shortpixel_meta WHERE ts_optimized >= '2025-09-16 17:15:56' and ts_optimized <= '2025-10-16 17:15:56'</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: SELECT count(id) FROM wp_shortpixel_meta WHERE ts_optimized &gt;= :param0  and ts_optimized &lt;= :param1  | parameters: 2025-09-16 17:15:56, 2025-10-16 17:15:56</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: SQLSTATE[HY000]: General error: 1 no such table: wp_shortpixel_meta.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wpdb.php(3041): WP_SQLite_DB->query('SELECT count(id...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(434): wpdb->get_var('SELECT count(id...')
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(208): ShortPixel\Model\StatsModel->countMonthlyOptimized(4)
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(188): ShortPixel\Model\StatsModel->fetchStatData()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/StatsController.php(53): ShortPixel\Model\StatsModel->grab(4)
+#6 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(68): ShortPixel\Controller\StatsController->find('period', 'months', 4)
+#7 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(83): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage(Object(stdClass))
+#8 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(37): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded(Object(stdClass))
+#9 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNoticeModel.php(54): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger()
+#10 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(18): ShortPixel\Model\AdminNoticeModel->load()
+#11 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(228): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load()
+#12 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(200): ShortPixel\Controller\AdminNoticesController->loadNotices()
+#13 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Controller\AdminNoticesController->check_admin_notices('')
+#14 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(false, Array)
+#15 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#16 /workspaces/UX221Lab2/.wordpress/wp-admin/admin-header.php(313): do_action('admin_notices')
+#17 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(244): require_once('/workspaces/UX2...')
+#18 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#19 {main}</pre>
+ for query SELECT count(id) FROM wp_shortpixel_meta WHERE ts_optimized >= '2025-09-16 17:15:56' and ts_optimized <= '2025-10-16 17:15:56' made by require_once('wp-admin/admin.php'), require_once('wp-admin/admin-header.php'), do_action('admin_notices'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Controller\AdminNoticesController->check_admin_notices, ShortPixel\Controller\AdminNoticesController->loadNotices, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load, ShortPixel\Model\AdminNoticeModel->load, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage, ShortPixel\Controller\StatsController->find, ShortPixel\Model\StatsModel->grab, ShortPixel\Model\StatsModel->fetchStatData, ShortPixel\Model\StatsModel->countMonthlyOptimized, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>SELECT count(id) FROM wp_shortpixel_postmeta WHERE tsOptimized >= '2025-10-16 17:15:56' and tsOptimized <= '2025-11-16 17:15:56'</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: SELECT count(id) FROM wp_shortpixel_postmeta WHERE tsOptimized &gt;= :param0  and tsOptimized &lt;= :param1  | parameters: 2025-10-16 17:15:56, 2025-11-16 17:15:56</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: SQLSTATE[HY000]: General error: 1 no such table: wp_shortpixel_postmeta.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wpdb.php(3041): WP_SQLite_DB->query('SELECT count(id...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(429): wpdb->get_var('SELECT count(id...')
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(208): ShortPixel\Model\StatsModel->countMonthlyOptimized(3)
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(188): ShortPixel\Model\StatsModel->fetchStatData()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/StatsController.php(53): ShortPixel\Model\StatsModel->grab(3)
+#6 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(68): ShortPixel\Controller\StatsController->find('period', 'months', 3)
+#7 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(83): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage(Object(stdClass))
+#8 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(37): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded(Object(stdClass))
+#9 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNoticeModel.php(54): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger()
+#10 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(18): ShortPixel\Model\AdminNoticeModel->load()
+#11 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(228): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load()
+#12 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(200): ShortPixel\Controller\AdminNoticesController->loadNotices()
+#13 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Controller\AdminNoticesController->check_admin_notices('')
+#14 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(false, Array)
+#15 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#16 /workspaces/UX221Lab2/.wordpress/wp-admin/admin-header.php(313): do_action('admin_notices')
+#17 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(244): require_once('/workspaces/UX2...')
+#18 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#19 {main}</pre>
+ for query SELECT count(id) FROM wp_shortpixel_postmeta WHERE tsOptimized >= '2025-10-16 17:15:56' and tsOptimized <= '2025-11-16 17:15:56' made by require_once('wp-admin/admin.php'), require_once('wp-admin/admin-header.php'), do_action('admin_notices'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Controller\AdminNoticesController->check_admin_notices, ShortPixel\Controller\AdminNoticesController->loadNotices, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load, ShortPixel\Model\AdminNoticeModel->load, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage, ShortPixel\Controller\StatsController->find, ShortPixel\Model\StatsModel->grab, ShortPixel\Model\StatsModel->fetchStatData, ShortPixel\Model\StatsModel->countMonthlyOptimized, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>SELECT count(id) FROM wp_shortpixel_meta WHERE ts_optimized >= '2025-10-16 17:15:56' and ts_optimized <= '2025-11-16 17:15:56'</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: SELECT count(id) FROM wp_shortpixel_meta WHERE ts_optimized &gt;= :param0  and ts_optimized &lt;= :param1  | parameters: 2025-10-16 17:15:56, 2025-11-16 17:15:56</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: SQLSTATE[HY000]: General error: 1 no such table: wp_shortpixel_meta.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wpdb.php(3041): WP_SQLite_DB->query('SELECT count(id...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(434): wpdb->get_var('SELECT count(id...')
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(208): ShortPixel\Model\StatsModel->countMonthlyOptimized(3)
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(188): ShortPixel\Model\StatsModel->fetchStatData()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/StatsController.php(53): ShortPixel\Model\StatsModel->grab(3)
+#6 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(68): ShortPixel\Controller\StatsController->find('period', 'months', 3)
+#7 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(83): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage(Object(stdClass))
+#8 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(37): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded(Object(stdClass))
+#9 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNoticeModel.php(54): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger()
+#10 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(18): ShortPixel\Model\AdminNoticeModel->load()
+#11 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(228): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load()
+#12 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(200): ShortPixel\Controller\AdminNoticesController->loadNotices()
+#13 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Controller\AdminNoticesController->check_admin_notices('')
+#14 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(false, Array)
+#15 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#16 /workspaces/UX221Lab2/.wordpress/wp-admin/admin-header.php(313): do_action('admin_notices')
+#17 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(244): require_once('/workspaces/UX2...')
+#18 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#19 {main}</pre>
+ for query SELECT count(id) FROM wp_shortpixel_meta WHERE ts_optimized >= '2025-10-16 17:15:56' and ts_optimized <= '2025-11-16 17:15:56' made by require_once('wp-admin/admin.php'), require_once('wp-admin/admin-header.php'), do_action('admin_notices'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Controller\AdminNoticesController->check_admin_notices, ShortPixel\Controller\AdminNoticesController->loadNotices, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load, ShortPixel\Model\AdminNoticeModel->load, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage, ShortPixel\Controller\StatsController->find, ShortPixel\Model\StatsModel->grab, ShortPixel\Model\StatsModel->fetchStatData, ShortPixel\Model\StatsModel->countMonthlyOptimized, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>SELECT count(id) FROM wp_shortpixel_postmeta WHERE tsOptimized >= '2025-11-16 17:15:56' and tsOptimized <= '2025-12-16 17:15:56'</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: SELECT count(id) FROM wp_shortpixel_postmeta WHERE tsOptimized &gt;= :param0  and tsOptimized &lt;= :param1  | parameters: 2025-11-16 17:15:56, 2025-12-16 17:15:56</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: SQLSTATE[HY000]: General error: 1 no such table: wp_shortpixel_postmeta.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wpdb.php(3041): WP_SQLite_DB->query('SELECT count(id...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(429): wpdb->get_var('SELECT count(id...')
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(208): ShortPixel\Model\StatsModel->countMonthlyOptimized(2)
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(188): ShortPixel\Model\StatsModel->fetchStatData()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/StatsController.php(53): ShortPixel\Model\StatsModel->grab(2)
+#6 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(68): ShortPixel\Controller\StatsController->find('period', 'months', 2)
+#7 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(83): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage(Object(stdClass))
+#8 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(37): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded(Object(stdClass))
+#9 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNoticeModel.php(54): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger()
+#10 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(18): ShortPixel\Model\AdminNoticeModel->load()
+#11 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(228): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load()
+#12 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(200): ShortPixel\Controller\AdminNoticesController->loadNotices()
+#13 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Controller\AdminNoticesController->check_admin_notices('')
+#14 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(false, Array)
+#15 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#16 /workspaces/UX221Lab2/.wordpress/wp-admin/admin-header.php(313): do_action('admin_notices')
+#17 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(244): require_once('/workspaces/UX2...')
+#18 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#19 {main}</pre>
+ for query SELECT count(id) FROM wp_shortpixel_postmeta WHERE tsOptimized >= '2025-11-16 17:15:56' and tsOptimized <= '2025-12-16 17:15:56' made by require_once('wp-admin/admin.php'), require_once('wp-admin/admin-header.php'), do_action('admin_notices'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Controller\AdminNoticesController->check_admin_notices, ShortPixel\Controller\AdminNoticesController->loadNotices, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load, ShortPixel\Model\AdminNoticeModel->load, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage, ShortPixel\Controller\StatsController->find, ShortPixel\Model\StatsModel->grab, ShortPixel\Model\StatsModel->fetchStatData, ShortPixel\Model\StatsModel->countMonthlyOptimized, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>SELECT count(id) FROM wp_shortpixel_meta WHERE ts_optimized >= '2025-11-16 17:15:56' and ts_optimized <= '2025-12-16 17:15:56'</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: SELECT count(id) FROM wp_shortpixel_meta WHERE ts_optimized &gt;= :param0  and ts_optimized &lt;= :param1  | parameters: 2025-11-16 17:15:56, 2025-12-16 17:15:56</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: SQLSTATE[HY000]: General error: 1 no such table: wp_shortpixel_meta.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wpdb.php(3041): WP_SQLite_DB->query('SELECT count(id...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(434): wpdb->get_var('SELECT count(id...')
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(208): ShortPixel\Model\StatsModel->countMonthlyOptimized(2)
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(188): ShortPixel\Model\StatsModel->fetchStatData()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/StatsController.php(53): ShortPixel\Model\StatsModel->grab(2)
+#6 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(68): ShortPixel\Controller\StatsController->find('period', 'months', 2)
+#7 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(83): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage(Object(stdClass))
+#8 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(37): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded(Object(stdClass))
+#9 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNoticeModel.php(54): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger()
+#10 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(18): ShortPixel\Model\AdminNoticeModel->load()
+#11 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(228): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load()
+#12 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(200): ShortPixel\Controller\AdminNoticesController->loadNotices()
+#13 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Controller\AdminNoticesController->check_admin_notices('')
+#14 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(false, Array)
+#15 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#16 /workspaces/UX221Lab2/.wordpress/wp-admin/admin-header.php(313): do_action('admin_notices')
+#17 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(244): require_once('/workspaces/UX2...')
+#18 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#19 {main}</pre>
+ for query SELECT count(id) FROM wp_shortpixel_meta WHERE ts_optimized >= '2025-11-16 17:15:56' and ts_optimized <= '2025-12-16 17:15:56' made by require_once('wp-admin/admin.php'), require_once('wp-admin/admin-header.php'), do_action('admin_notices'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Controller\AdminNoticesController->check_admin_notices, ShortPixel\Controller\AdminNoticesController->loadNotices, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load, ShortPixel\Model\AdminNoticeModel->load, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage, ShortPixel\Controller\StatsController->find, ShortPixel\Model\StatsModel->grab, ShortPixel\Model\StatsModel->fetchStatData, ShortPixel\Model\StatsModel->countMonthlyOptimized, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>SELECT count(id) FROM wp_shortpixel_postmeta WHERE tsOptimized >= '2025-12-16 17:15:56' and tsOptimized <= '2026-01-16 17:15:56'</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: SELECT count(id) FROM wp_shortpixel_postmeta WHERE tsOptimized &gt;= :param0  and tsOptimized &lt;= :param1  | parameters: 2025-12-16 17:15:56, 2026-01-16 17:15:56</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: SQLSTATE[HY000]: General error: 1 no such table: wp_shortpixel_postmeta.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wpdb.php(3041): WP_SQLite_DB->query('SELECT count(id...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(429): wpdb->get_var('SELECT count(id...')
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(208): ShortPixel\Model\StatsModel->countMonthlyOptimized(1)
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(188): ShortPixel\Model\StatsModel->fetchStatData()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/StatsController.php(53): ShortPixel\Model\StatsModel->grab(1)
+#6 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(68): ShortPixel\Controller\StatsController->find('period', 'months', 1)
+#7 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(83): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage(Object(stdClass))
+#8 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(37): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded(Object(stdClass))
+#9 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNoticeModel.php(54): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger()
+#10 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(18): ShortPixel\Model\AdminNoticeModel->load()
+#11 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(228): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load()
+#12 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(200): ShortPixel\Controller\AdminNoticesController->loadNotices()
+#13 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Controller\AdminNoticesController->check_admin_notices('')
+#14 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(false, Array)
+#15 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#16 /workspaces/UX221Lab2/.wordpress/wp-admin/admin-header.php(313): do_action('admin_notices')
+#17 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(244): require_once('/workspaces/UX2...')
+#18 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#19 {main}</pre>
+ for query SELECT count(id) FROM wp_shortpixel_postmeta WHERE tsOptimized >= '2025-12-16 17:15:56' and tsOptimized <= '2026-01-16 17:15:56' made by require_once('wp-admin/admin.php'), require_once('wp-admin/admin-header.php'), do_action('admin_notices'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Controller\AdminNoticesController->check_admin_notices, ShortPixel\Controller\AdminNoticesController->loadNotices, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load, ShortPixel\Model\AdminNoticeModel->load, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage, ShortPixel\Controller\StatsController->find, ShortPixel\Model\StatsModel->grab, ShortPixel\Model\StatsModel->fetchStatData, ShortPixel\Model\StatsModel->countMonthlyOptimized, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>SELECT count(id) FROM wp_shortpixel_meta WHERE ts_optimized >= '2025-12-16 17:15:56' and ts_optimized <= '2026-01-16 17:15:56'</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: SELECT count(id) FROM wp_shortpixel_meta WHERE ts_optimized &gt;= :param0  and ts_optimized &lt;= :param1  | parameters: 2025-12-16 17:15:56, 2026-01-16 17:15:56</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: SQLSTATE[HY000]: General error: 1 no such table: wp_shortpixel_meta.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wpdb.php(3041): WP_SQLite_DB->query('SELECT count(id...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(434): wpdb->get_var('SELECT count(id...')
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(208): ShortPixel\Model\StatsModel->countMonthlyOptimized(1)
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/StatsModel.php(188): ShortPixel\Model\StatsModel->fetchStatData()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/StatsController.php(53): ShortPixel\Model\StatsModel->grab(1)
+#6 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(68): ShortPixel\Controller\StatsController->find('period', 'months', 1)
+#7 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(83): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage(Object(stdClass))
+#8 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(37): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded(Object(stdClass))
+#9 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNoticeModel.php(54): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger()
+#10 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Model/AdminNotices/QuotaNoticeMonth.php(18): ShortPixel\Model\AdminNoticeModel->load()
+#11 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(228): ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load()
+#12 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/AdminNoticesController.php(200): ShortPixel\Controller\AdminNoticesController->loadNotices()
+#13 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\Controller\AdminNoticesController->check_admin_notices('')
+#14 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(false, Array)
+#15 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#16 /workspaces/UX221Lab2/.wordpress/wp-admin/admin-header.php(313): do_action('admin_notices')
+#17 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(244): require_once('/workspaces/UX2...')
+#18 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#19 {main}</pre>
+ for query SELECT count(id) FROM wp_shortpixel_meta WHERE ts_optimized >= '2025-12-16 17:15:56' and ts_optimized <= '2026-01-16 17:15:56' made by require_once('wp-admin/admin.php'), require_once('wp-admin/admin-header.php'), do_action('admin_notices'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\Controller\AdminNoticesController->check_admin_notices, ShortPixel\Controller\AdminNoticesController->loadNotices, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->load, ShortPixel\Model\AdminNoticeModel->load, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->checkTrigger, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->monthlyUpgradeNeeded, ShortPixel\Model\AdminNotices\QuotaNoticeMonth->getMonthAverage, ShortPixel\Controller\StatsController->find, ShortPixel\Model\StatsModel->grab, ShortPixel\Model\StatsModel->fetchStatData, ShortPixel\Model\StatsModel->countMonthlyOptimized, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE TABLE wp_shortpixel_folders (
+          id mediumint(9) NOT NULL AUTO_INCREMENT,
+          path varchar(512),
+          name varchar(150),
+          path_md5 char(32),
+          file_count int,
+          status SMALLINT NOT NULL DEFAULT 0,
+          parent SMALLINT DEFAULT 0,
+          ts_checked timestamp,
+          ts_updated timestamp,
+          ts_created timestamp,
+          PRIMARY KEY id (id)
+        ) DEFAULT CHARACTER SET utf8mb4</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Cannot combine AUTOINCREMENT and multiple primary keys in SQLite.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/upgrade.php(3324): WP_SQLite_DB->query('CREATE TABLE wp...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(168): dbDelta(Array)
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(497): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(92): ShortPixel\Controller\View\SettingsViewController->load_settings()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/shortpixel-plugin.php(734): ShortPixel\Controller\View\SettingsViewController->load()
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\ShortPixelPlugin->route('')
+#7 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#8 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#9 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(264): do_action('settings_page_w...')
+#10 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#11 {main}</pre>
+ for query CREATE TABLE wp_shortpixel_folders (
+          id mediumint(9) NOT NULL AUTO_INCREMENT,
+          path varchar(512),
+          name varchar(150),
+          path_md5 char(32),
+          file_count int,
+          status SMALLINT NOT NULL DEFAULT 0,
+          parent SMALLINT DEFAULT 0,
+          ts_checked timestamp,
+          ts_updated timestamp,
+          ts_created timestamp,
+          PRIMARY KEY id (id)
+        ) DEFAULT CHARACTER SET utf8mb4 made by require_once('wp-admin/admin.php'), do_action('settings_page_wp-shortpixel-settings'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\ShortPixelPlugin->route, ShortPixel\Controller\View\SettingsViewController->load, ShortPixel\Controller\View\SettingsViewController->load_settings, ShortPixel\Helper\InstallHelper::checkTables, dbDelta, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE TABLE wp_shortpixel_meta (
+          id mediumint(10) NOT NULL AUTO_INCREMENT,
+          folder_id mediumint(9) NOT NULL,
+          ext_meta_id int(10),
+          path varchar(512),
+          name varchar(150),
+          path_md5 char(32),
+          compressed_size int(10) NOT NULL DEFAULT 0,
+          compression_type tinyint,
+          keep_exif tinyint DEFAULT 0,
+          cmyk2rgb tinyint DEFAULT 0,
+          resize tinyint,
+          resize_width smallint,
+          resize_height smallint,
+          backup tinyint DEFAULT 0,
+          status SMALLINT NOT NULL DEFAULT 0,
+          retries tinyint NOT NULL DEFAULT 0,
+          message varchar(255),
+          ts_added timestamp,
+          ts_optimized timestamp,
+					extra_info LONGTEXT,
+          PRIMARY KEY sp_id (id)
+        ) DEFAULT CHARACTER SET utf8mb4</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Cannot combine AUTOINCREMENT and multiple primary keys in SQLite.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/upgrade.php(3324): WP_SQLite_DB->query('CREATE TABLE wp...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(169): dbDelta(Array)
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(497): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(92): ShortPixel\Controller\View\SettingsViewController->load_settings()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/shortpixel-plugin.php(734): ShortPixel\Controller\View\SettingsViewController->load()
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\ShortPixelPlugin->route('')
+#7 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#8 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#9 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(264): do_action('settings_page_w...')
+#10 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#11 {main}</pre>
+ for query CREATE TABLE wp_shortpixel_meta (
+          id mediumint(10) NOT NULL AUTO_INCREMENT,
+          folder_id mediumint(9) NOT NULL,
+          ext_meta_id int(10),
+          path varchar(512),
+          name varchar(150),
+          path_md5 char(32),
+          compressed_size int(10) NOT NULL DEFAULT 0,
+          compression_type tinyint,
+          keep_exif tinyint DEFAULT 0,
+          cmyk2rgb tinyint DEFAULT 0,
+          resize tinyint,
+          resize_width smallint,
+          resize_height smallint,
+          backup tinyint DEFAULT 0,
+          status SMALLINT NOT NULL DEFAULT 0,
+          retries tinyint NOT NULL DEFAULT 0,
+          message varchar(255),
+          ts_added timestamp,
+          ts_optimized timestamp,
+					extra_info LONGTEXT,
+          PRIMARY KEY sp_id (id)
+        ) DEFAULT CHARACTER SET utf8mb4 made by require_once('wp-admin/admin.php'), do_action('settings_page_wp-shortpixel-settings'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\ShortPixelPlugin->route, ShortPixel\Controller\View\SettingsViewController->load, ShortPixel\Controller\View\SettingsViewController->load_settings, ShortPixel\Helper\InstallHelper::checkTables, dbDelta, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE TABLE wp_shortpixel_postmeta (
+			 id bigint unsigned NOT NULL AUTO_INCREMENT,
+			 attach_id bigint unsigned NOT NULL,
+			 parent bigint unsigned NOT NULL,
+			 image_type tinyint default 0,
+			 size varchar(200),
+			 status tinyint default 0,
+			 compression_type tinyint,
+			 compressed_size  int,
+			 original_size int,
+			 tsAdded timestamp,
+			 tsOptimized  timestamp,
+			 extra_info LONGTEXT,
+			 PRIMARY KEY id (id)
+		 ) DEFAULT CHARACTER SET utf8mb4</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Cannot combine AUTOINCREMENT and multiple primary keys in SQLite.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/upgrade.php(3324): WP_SQLite_DB->query('CREATE TABLE wp...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(170): dbDelta(Array)
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(497): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(92): ShortPixel\Controller\View\SettingsViewController->load_settings()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/shortpixel-plugin.php(734): ShortPixel\Controller\View\SettingsViewController->load()
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\ShortPixelPlugin->route('')
+#7 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#8 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#9 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(264): do_action('settings_page_w...')
+#10 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#11 {main}</pre>
+ for query CREATE TABLE wp_shortpixel_postmeta (
+			 id bigint unsigned NOT NULL AUTO_INCREMENT,
+			 attach_id bigint unsigned NOT NULL,
+			 parent bigint unsigned NOT NULL,
+			 image_type tinyint default 0,
+			 size varchar(200),
+			 status tinyint default 0,
+			 compression_type tinyint,
+			 compressed_size  int,
+			 original_size int,
+			 tsAdded timestamp,
+			 tsOptimized  timestamp,
+			 extra_info LONGTEXT,
+			 PRIMARY KEY id (id)
+		 ) DEFAULT CHARACTER SET utf8mb4 made by require_once('wp-admin/admin.php'), do_action('settings_page_wp-shortpixel-settings'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\ShortPixelPlugin->route, ShortPixel\Controller\View\SettingsViewController->load, ShortPixel\Controller\View\SettingsViewController->load_settings, ShortPixel\Helper\InstallHelper::checkTables, dbDelta, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE TABLE wp_shortpixel_aipostmeta (
+				id bigint unsigned not null AUTO_INCREMENT, 
+				post_type tinyint default 1,
+				attach_id bigint unsigned NOT NULL,  
+				original_data text, 
+				generated_data text, 
+				old_filename varchar(300), 
+				new_filename varchar(300),
+				status int, 
+				tsUpdated timestamp, 
+				PRIMARY KEY id (id)
+		) DEFAULT CHARACTER SET utf8mb4</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Cannot combine AUTOINCREMENT and multiple primary keys in SQLite.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-admin/includes/upgrade.php(3324): WP_SQLite_DB->query('CREATE TABLE wp...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(171): dbDelta(Array)
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(497): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(92): ShortPixel\Controller\View\SettingsViewController->load_settings()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/shortpixel-plugin.php(734): ShortPixel\Controller\View\SettingsViewController->load()
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\ShortPixelPlugin->route('')
+#7 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#8 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#9 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(264): do_action('settings_page_w...')
+#10 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#11 {main}</pre>
+ for query CREATE TABLE wp_shortpixel_aipostmeta (
+				id bigint unsigned not null AUTO_INCREMENT, 
+				post_type tinyint default 1,
+				attach_id bigint unsigned NOT NULL,  
+				original_data text, 
+				generated_data text, 
+				old_filename varchar(300), 
+				new_filename varchar(300),
+				status int, 
+				tsUpdated timestamp, 
+				PRIMARY KEY id (id)
+		) DEFAULT CHARACTER SET utf8mb4 made by require_once('wp-admin/admin.php'), do_action('settings_page_wp-shortpixel-settings'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\ShortPixelPlugin->route, ShortPixel\Controller\View\SettingsViewController->load, ShortPixel\Controller\View\SettingsViewController->load_settings, ShortPixel\Helper\InstallHelper::checkTables, dbDelta, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX path ON wp_shortpixel_meta ( path)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX pa...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(497): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(92): ShortPixel\Controller\View\SettingsViewController->load_settings()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/shortpixel-plugin.php(734): ShortPixel\Controller\View\SettingsViewController->load()
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\ShortPixelPlugin->route('')
+#7 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#8 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#9 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(264): do_action('settings_page_w...')
+#10 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#11 {main}</pre>
+ for query CREATE INDEX path ON wp_shortpixel_meta ( path) made by require_once('wp-admin/admin.php'), do_action('settings_page_wp-shortpixel-settings'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\ShortPixelPlugin->route, ShortPixel\Controller\View\SettingsViewController->load, ShortPixel\Controller\View\SettingsViewController->load_settings, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX path ON wp_shortpixel_folders ( path)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX pa...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(497): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(92): ShortPixel\Controller\View\SettingsViewController->load_settings()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/shortpixel-plugin.php(734): ShortPixel\Controller\View\SettingsViewController->load()
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\ShortPixelPlugin->route('')
+#7 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#8 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#9 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(264): do_action('settings_page_w...')
+#10 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#11 {main}</pre>
+ for query CREATE INDEX path ON wp_shortpixel_folders ( path) made by require_once('wp-admin/admin.php'), do_action('settings_page_wp-shortpixel-settings'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\ShortPixelPlugin->route, ShortPixel\Controller\View\SettingsViewController->load, ShortPixel\Controller\View\SettingsViewController->load_settings, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX attach_id ON wp_shortpixel_postmeta ( attach_id)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX at...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(497): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(92): ShortPixel\Controller\View\SettingsViewController->load_settings()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/shortpixel-plugin.php(734): ShortPixel\Controller\View\SettingsViewController->load()
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\ShortPixelPlugin->route('')
+#7 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#8 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#9 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(264): do_action('settings_page_w...')
+#10 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#11 {main}</pre>
+ for query CREATE INDEX attach_id ON wp_shortpixel_postmeta ( attach_id) made by require_once('wp-admin/admin.php'), do_action('settings_page_wp-shortpixel-settings'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\ShortPixelPlugin->route, ShortPixel\Controller\View\SettingsViewController->load, ShortPixel\Controller\View\SettingsViewController->load_settings, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX parent ON wp_shortpixel_postmeta ( parent)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX pa...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(497): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(92): ShortPixel\Controller\View\SettingsViewController->load_settings()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/shortpixel-plugin.php(734): ShortPixel\Controller\View\SettingsViewController->load()
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\ShortPixelPlugin->route('')
+#7 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#8 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#9 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(264): do_action('settings_page_w...')
+#10 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#11 {main}</pre>
+ for query CREATE INDEX parent ON wp_shortpixel_postmeta ( parent) made by require_once('wp-admin/admin.php'), do_action('settings_page_wp-shortpixel-settings'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\ShortPixelPlugin->route, ShortPixel\Controller\View\SettingsViewController->load, ShortPixel\Controller\View\SettingsViewController->load_settings, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX size ON wp_shortpixel_postmeta ( size)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX si...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(497): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(92): ShortPixel\Controller\View\SettingsViewController->load_settings()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/shortpixel-plugin.php(734): ShortPixel\Controller\View\SettingsViewController->load()
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\ShortPixelPlugin->route('')
+#7 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#8 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#9 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(264): do_action('settings_page_w...')
+#10 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#11 {main}</pre>
+ for query CREATE INDEX size ON wp_shortpixel_postmeta ( size) made by require_once('wp-admin/admin.php'), do_action('settings_page_wp-shortpixel-settings'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\ShortPixelPlugin->route, ShortPixel\Controller\View\SettingsViewController->load, ShortPixel\Controller\View\SettingsViewController->load_settings, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX status ON wp_shortpixel_postmeta ( status)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX st...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(497): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(92): ShortPixel\Controller\View\SettingsViewController->load_settings()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/shortpixel-plugin.php(734): ShortPixel\Controller\View\SettingsViewController->load()
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\ShortPixelPlugin->route('')
+#7 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#8 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#9 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(264): do_action('settings_page_w...')
+#10 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#11 {main}</pre>
+ for query CREATE INDEX status ON wp_shortpixel_postmeta ( status) made by require_once('wp-admin/admin.php'), do_action('settings_page_wp-shortpixel-settings'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\ShortPixelPlugin->route, ShortPixel\Controller\View\SettingsViewController->load, ShortPixel\Controller\View\SettingsViewController->load_settings, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>CREATE INDEX compression_type ON wp_shortpixel_postmeta ( compression_type)</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: Unknown create type: INDEX.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(208): WP_SQLite_DB->query('CREATE INDEX co...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Helper/InstallHelper.php(173): ShortPixel\Helper\InstallHelper::checkIndexes()
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(497): ShortPixel\Helper\InstallHelper::checkTables()
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(92): ShortPixel\Controller\View\SettingsViewController->load_settings()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/shortpixel-plugin.php(734): ShortPixel\Controller\View\SettingsViewController->load()
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\ShortPixelPlugin->route('')
+#7 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#8 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#9 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(264): do_action('settings_page_w...')
+#10 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#11 {main}</pre>
+ for query CREATE INDEX compression_type ON wp_shortpixel_postmeta ( compression_type) made by require_once('wp-admin/admin.php'), do_action('settings_page_wp-shortpixel-settings'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\ShortPixelPlugin->route, ShortPixel\Controller\View\SettingsViewController->load, ShortPixel\Controller\View\SettingsViewController->load_settings, ShortPixel\Helper\InstallHelper::checkTables, ShortPixel\Helper\InstallHelper::checkIndexes, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:15:56 UTC] WordPress database error <div style="clear:both">&nbsp;</div>
+<div class="queries" style="clear:both;margin-bottom:2px;border:red dotted thin;">
+<p>MySQL query:</p>
+<p>select round(AVG(100-(compressed_size / original_size * 100))) from wp_shortpixel_postmeta 
+                  where status = 2 and compressed_size > 0 and original_size > 0 order by id desc limit 1000</p>
+<p>Queries made or created this session were:</p>
+<ol>
+<li>Executing: BEGIN | (no parameters)</li>
+<li>Executing: select round(AVG(100-(compressed_size / original_size * 100))) from wp_shortpixel_postmeta 
+                  where status = 2 and compressed_size &gt; 0 and original_size &gt; 0 order by id desc limit 1000 | (no parameters)</li>
+<li>Executing: ROLLBACK | (no parameters)</li>
+</ol>
+</div>
+<div style="clear:both;margin-bottom:2px;border:red dotted thin;" class="error_message" style="border-bottom:dotted blue thin;">
+Error occurred at line 4117 in Function <code>handle_error</code>. Error message was: SQLSTATE[HY000]: General error: 1 no such table: wp_shortpixel_postmeta.
+</div>
+<p>Backtrace:</p>
+<pre>#0 /workspaces/UX221Lab2/.wordpress/wp-content/mu-plugins/sqlite-database-integration/wp-includes/sqlite/class-wp-sqlite-db.php(287): WP_SQLite_Translator->get_error_message()
+#1 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wpdb.php(3041): WP_SQLite_DB->query('select round(AV...')
+#2 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/StatsController.php(87): wpdb->get_var('select round(AV...')
+#3 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(512): ShortPixel\Controller\StatsController->getAverageCompression()
+#4 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/class/Controller/View/SettingsViewController.php(92): ShortPixel\Controller\View\SettingsViewController->load_settings()
+#5 /workspaces/UX221Lab2/.wordpress/wp-content/plugins/shortpixel-image-optimiser/shortpixel-plugin.php(734): ShortPixel\Controller\View\SettingsViewController->load()
+#6 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(341): ShortPixel\ShortPixelPlugin->route('')
+#7 /workspaces/UX221Lab2/.wordpress/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#8 /workspaces/UX221Lab2/.wordpress/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#9 /workspaces/UX221Lab2/.wordpress/wp-admin/admin.php(264): do_action('settings_page_w...')
+#10 /workspaces/UX221Lab2/.wordpress/wp-admin/options-general.php(10): require_once('/workspaces/UX2...')
+#11 {main}</pre>
+ for query select round(AVG(100-(compressed_size / original_size * 100))) from wp_shortpixel_postmeta 
+                  where status = 2 and compressed_size > 0 and original_size > 0 order by id desc limit 1000 made by require_once('wp-admin/admin.php'), do_action('settings_page_wp-shortpixel-settings'), WP_Hook->do_action, WP_Hook->apply_filters, ShortPixel\ShortPixelPlugin->route, ShortPixel\Controller\View\SettingsViewController->load, ShortPixel\Controller\View\SettingsViewController->load_settings, ShortPixel\Controller\StatsController->getAverageCompression, WP_SQLite_DB->query, WP_SQLite_DB->print_error
+[16-Jan-2026 17:20:09 UTC] Cron reschedule event error for hook: imagify_optimize_media_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"imagify_optimize_media_cron_interval","args":[],"interval":300}
